@@ -7,7 +7,7 @@
 
 ---
 
-## // Experience — Onesiam (Onesiam.co.th)
+## // During my internship at — Onesiam (Onesiam.co.th)
 
 - Developed a steel grating **e-commerce web platform** (`React`, `Next.js`, `Vite`, `Tailwind CSS`)
 - Connected and managed **MySQL** & **Docker** backend infrastructure
