@@ -1,4 +1,4 @@
-# Risk (Information Security)
+# Risk
 
 ## นิยามตาม [CISSP Student Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
 
