@@ -9,4 +9,4 @@
 ### 2. Computer Security Day
 - อธิบายความหมายคำศัพท์จาก CompTIA 1 คำ
 
-ลิงก์ส่งงาน -> [Policy](https://watsapol-pinkrekkrij-art.github.io/Policy)
+ลิงก์ส่งงาน -> [Policy](https://Sirawit17766.github.io/Risk)
