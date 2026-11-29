@@ -22,8 +22,8 @@
 
 ![React](./image/react.svg)
 ![Vite](./image/vite.svg)
-![Tailwind](./image/tailwind.svg)
-![Node.js](./image/nodejs.svg)
+![Tailwind](./image/tailwindcss.svg)
+![Node.js](./image/node.svg)
 ![Ollama](./image/ollama.svg)
 ![NextJs](./image/Next.svg)
 ![Docker](./image/docker.svg)
