@@ -15,7 +15,7 @@
 
 ---
 
-## // Toolkit
+## // Tool
 
 ![React](./image/react.svg) ![NextJs](./image/Next.svg) ![Vite](./image/vite.svg) ![Tailwind](./image/tailwindcss.svg) ![Node.js](./image/node.svg) ![MySQL](./image/mysql.svg) ![Docker](./image/docker.svg) ![Ollama](./image/ollama.svg)
 
