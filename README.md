@@ -4,7 +4,7 @@
 ### 1. GitHub Page
 - สร้างหน้าโปรไฟล์ของตัวเองโดยการเขียนไฟล์ Markdown
 
-ลิงก์ส่งงาน -> [My Profile](https://watsapol-pinkrekkrij-art.github.io/Profile)
+ลิงก์ส่งงาน -> [My Profile](https://Sirawit17766.github.io/profile)
 
 ### 2. Computer Security Day
 - อธิบายความหมายคำศัพท์จาก CompTIA 1 คำ
