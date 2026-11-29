@@ -7,7 +7,7 @@
 
 ---
 
-## // Experience — Onesiam (Digital Economy Promotion Agency)
+## // Experience — Onesiam (Onesiam.co.th)
 
 - Developed a steel grating **e-commerce web platform** (`React`, `Next.js`, `Vite`, `Tailwind CSS`)
 - Connected and managed **MySQL** & **Docker** backend infrastructure
@@ -21,7 +21,7 @@
 
 ---
 
-## // Works
+## // Project
 
 | Name | Overview | Built With |
 | :--- | :--- | :--- |
@@ -30,7 +30,7 @@
 
 ---
 
-## // Links
+## // Contact
 
 - **GitHub** — [@Sirawit17766](https://github.com/Sirawit17766)
 - **Email** — [peemhand17766@gmail.com](mailto:peemhand17766@gmail.com)
