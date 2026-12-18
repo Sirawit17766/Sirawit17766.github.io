@@ -2,4 +2,4 @@
 
 > Integrity Checking in Linux
 
-![X-mas](./image/Sirawit_tathip.jpg)
+![integrity](./image/integrity.png)
