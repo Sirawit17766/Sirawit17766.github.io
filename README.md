@@ -15,4 +15,4 @@
 ลิงก์ส่งงาน -> [Steg](https://Sirawit17766.github.io/Steg)
 
 ### 4. Integrity Checking in linux
-ลิงก์ส่งงาน -> [Integrity](https://Sirawit17766.github.io/Integrity)
+ลิงก์ส่งงาน -> [Integrity](https://Sirawit17766.github.io/integrity)
