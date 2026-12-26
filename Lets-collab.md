@@ -72,14 +72,14 @@ New-NetFirewallRule -DisplayName "WSL SSH Lab 2222" -Direction Inbound -Action A
 ## 4. วิธีการเชื่อมต่อของสมาชิก (SSH Clients)
 
 * **Termius:** Address `192.168.1.146`, Port `2222`
-  ![Termius](./images/termius_vayu.jpg)
+  ![Termius](./image/termius_vayu.jpg)
 * **PowerShell:** `ssh sirawit@192.168.1.146 -p 2222`
-  ![Powershell](./images/powershell_peem.jpg)
+  ![Powershell](./image/powershell_peem.jpg)
 * **PuTTY:** Host Name `192.168.1.146`, Port `2222`, Connection type `SSH` (หรือผ่าน CLI: `putty.exe -ssh keerati@192.168.1.146 -P 2222`)
-  ![putty](./images/putty.jpg)
-  ![putty](./images/putty_cs.jpg)
+  ![putty](./image/putty.jpg)
+  ![putty](./image/putty_cs.jpg)
 * **Command Prompt:** `ssh watsapol@192.168.1.146 -p 2222`
-  ![cmd](./images/server.jpg)
+  ![cmd](./image/server.jpg)
 
 ---
 
@@ -96,7 +96,7 @@ New-NetFirewallRule -DisplayName "WSL SSH Lab 2222" -Direction Inbound -Action A
 
 ### ผลลัพธ์จาก Terminal จริง
 
-![who](./images/who.jpg)
+![who](./image/who.jpg)
 
 *(พื้นที่สำหรับแทรกรูปภาพ: ผลลัพธ์คำสั่ง `who -u` ที่แสดงผู้ใช้ครบทั้ง 4 คน)*
 
